@@ -1,0 +1,178 @@
+body {
+        font-family: "Poppins", sans-serif;
+        margin: 0;
+        background: linear-gradient(135deg, #0d1b3a, #0a1130);
+        color: white;
+        height: 100%;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding-top: 30px;
+      }
+
+      .container {
+        width: 95%;
+        padding-top: 50px;
+        max-width: 1200px;
+        display: flex;
+        gap: 25px;
+      }
+
+      /* LEFT PANEL */
+      .left-panel {
+        max-height: 90%;
+        background: rgba(255, 255, 255, 0.08);
+        border-radius: 16px;
+        padding: 25px 30px;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.15);
+      }
+
+      h1 {
+        margin: 0 0 20px 0;
+        font-size: 26px;
+        font-weight: 600;
+        text-align: center;
+      }
+
+      textarea {
+        width: 100%;
+        padding: 14px;
+        border-radius: 10px;
+        border: none;
+        font-size: 15px;
+        background: rgba(255, 255, 255, 0.1);
+        color: white;
+        resize: vertical;
+        min-height: 100px;
+        outline: none;
+      }
+
+      .option-group {
+        margin-top: 20px;
+      }
+
+      .group-title {
+        font-weight: bold;
+        font-size: 14px;
+        margin-bottom: 8px;
+      }
+
+      .options {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+
+      .option-btn {
+        padding: 7px 14px;
+        background: rgba(255, 255, 255, 0.1);
+        border-radius: 20px;
+        font-size: 13px;
+        cursor: pointer;
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        transition: 0.2s;
+      }
+
+      .option-btn:hover {
+        background: rgba(255, 255, 255, 0.2);
+      }
+
+      .option-btn.active {
+        background: #5865f5;
+        border-color: #5865f5;
+        color: white;
+      }
+
+      .generate-btn {
+        margin-top: 20px;
+        width: 100%;
+        padding: 14px;
+        background: #5865f5;
+        color: white;
+        border: none;
+        border-radius: 10px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: 0.25s;
+      }
+
+      .generate-btn:hover {
+        background: #6c75ff;
+      }
+
+      /* RIGHT PANEL */
+      .right-panel {
+        width: 45%;
+        max-height: 90%;
+        background: rgba(255, 255, 255, 0.08);
+        border-radius: 16px;
+        padding: 25px;
+        text-align: center;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.15);
+      }
+      .image-area {
+        width: 100%;
+        min-height: 200px; /* Prevent collapse before image loads */
+        height: auto;
+        background: rgba(255, 255, 255, 0.05);
+        border-radius: 16px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+      }
+
+      .image-area img {
+        width: 100%;
+        height: auto; /* <-- Keep real aspect ratio */
+        object-fit: contain;
+      }
+
+      .loading-text {
+        font-size: 18px;
+        color: #ddd;
+        animation: blink 1s infinite;
+      }
+
+      @keyframes blink {
+        50% {
+          opacity: 0.4;
+        }
+      }
+
+      .actions {
+        margin-top: 15px;
+        display: flex;
+        justify-content: center;
+        gap: 12px;
+      }
+
+      .actions button {
+        background: #333;
+        padding: 10px 16px;
+        border-radius: 8px;
+        color: white;
+        border: none;
+        cursor: pointer;
+        font-size: 14px;
+      }
+
+      .delete-btn {
+        background: #c62828;
+      }
+
+
+      @media(max-width: 600px){
+        .container{
+          padding: 2rem;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+        }
+        .right-panel{
+          width: 85%;
+        }
+      }

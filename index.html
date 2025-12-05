@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>AI Image Generator</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="container">
+      <!-- LEFT SIDE -->
+      <div class="left-panel">
+        <h1>AI Image Generator</h1>
+
+        <textarea
+          id="customPrompt"
+          placeholder="Describe your image..."
+        ></textarea>
+
+        <!-- Quick Prompts -->
+        <div class="option-group">
+          <div class="group-title">Quick Prompts:</div>
+          <div class="options">
+            <div class="option-btn" onclick="applyPrompt(this)">
+              Futuristic city
+            </div>
+            <div class="option-btn" onclick="applyPrompt(this)">
+              Dragon flying
+            </div>
+            <div class="option-btn" onclick="applyPrompt(this)">
+              Cyberpunk portrait
+            </div>
+            <div class="option-btn" onclick="applyPrompt(this)">
+              Tropical sunset
+            </div>
+            <div class="option-btn" onclick="applyPrompt(this)">
+              Floating castle
+            </div>
+            <div class="option-btn" onclick="applyPrompt(this)">
+              Cat astronaut
+            </div>
+            <div class="option-btn" onclick="applyPrompt(this)">
+              Jungle temple
+            </div>
+            <div class="option-btn" onclick="applyPrompt(this)">
+              Robot chess
+            </div>
+          </div>
+        </div>
+
+        <!-- Model -->
+        <div class="option-group">
+          <div class="group-title">Model:</div>
+          <div class="options" id="modelOptions">
+            <div class="option-btn active" data-value="flux">FLUX.1-dev</div>
+            <div class="option-btn" data-value="sdxl">Stable Diffusion XL</div>
+            <div class="option-btn" data-value="dalle3">DALL·E 3</div>
+          </div>
+        </div>
+
+        <!-- Size -->
+        <div class="option-group">
+          <div class="group-title">Image Size:</div>
+          <div class="options" id="sizeOptions">
+            <div class="option-btn active" data-value="1:1">Square 1:1</div>
+            <div class="option-btn" data-value="16:9">Landscape</div>
+            <div class="option-btn" data-value="9:16">Portrait</div>
+          </div>
+        </div>
+
+        <button class="generate-btn" onclick="startGeneration()">
+          Generate
+        </button>
+      </div>
+
+      <!-- RIGHT SIDE -->
+      <div class="right-panel">
+        <div class="image-area">
+          <div id="loading" class="loading-text" style="display: none">
+            Generating...
+          </div>
+          <img
+            id="genImage"
+            src="https://i0.wp.com/picjumbo.com/wp-content/uploads/beautiful-fall-nature-scenery-free-image.jpeg?w=600&quality=80"
+          />
+        </div>
+
+        <div class="actions">
+          <button onclick="downloadImage()">Download</button>
+          <button class="delete-btn" onclick="deleteImage()">Delete</button>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
